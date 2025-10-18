@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>Bositkhon Projects Hub</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      background: linear-gradient(145deg, #0e0e0e, #1a1a1a);
+      font-family: "Segoe UI", sans-serif;
+      color: #fff;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      height: 100vh;
+      overflow-y: auto;
+    }
+    h1 {
+      margin-top: 40px;
+      font-size: 22px;
+      letter-spacing: 1px;
+    }
+    .projects {
+      width: 90%;
+      max-width: 400px;
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      margin-top: 20px;
+      margin-bottom: 40px;
+    }
+    button {
+      background: #232323;
+      border: none;
+      border-radius: 12px;
+      padding: 14px 20px;
+      color: #fff;
+      font-size: 16px;
+      text-align: left;
+      margin: 8px 0;
+      transition: 0.2s;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    button:hover {
+      background: #333;
+      transform: scale(1.02);
+    }
+    button span {
+      opacity: 0.8;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <h1>🧩 My Projects</h1>
+  <div class="projects">
+    <button onclick="openProject('https://bositkhannn.github.io/Password-Generator/')">
+      🛡 Password Generator <span>Password Generator</span>
+    </button>
+    <button onclick="openProject('https://bositkhannn.github.io/Memory-Match-Mini-Game/')">
+      📚 Memory Match Mini Game <span>Memory Match Mini Game</span>
+    </button>
+    <button onclick="openProject('https://bositkhannn.github.io/Quote-Generator/')">
+      ✨ Quote Generator <span>Quote Generator</span>
+    </button>
+    <button onclick="openProject('https://bositkhannn.github.io/Pomodoro-Timer/')">
+      ⏰ Pomodoro Timer <span>Pomodoro Timer</span>
+    </button>
+    <button onclick="openProject('https://bositkhannn.github.io/Daily_planner/')">
+      ✅ To-Do List <span>Smart planner</span>
+    </button>
+    <button onclick="openProject('https://bositkhannn.github.io/Expense-Tracker/')">
+      💰 Expense Tracker <span>Tracking Spendings</span>
+    </button>
+    <button onclick="openProject('https://bositkhannn.github.io/Tic-Tac-Toe-Mini-Game')">
+      🎛 Tic Tac Toe Mini Game <span>Tic Tac Toe</span>
+    </button>
+    <button onclick="openProject('https://bositkhannn.github.io/Geometry-Quiz/')">
+      📝 Geometry Quiz App <span>Geometry Quiz/span>
+    </button>
+    <button onclick="openProject('https://bositkhannn.github.io/Quiz_App_PLanguages/')">
+      🌐 Programmer's Quiz <span>Programming Language Quiz</span>
+    </button>
+    <button onclick="openProject('https://bositkhannn.github.io/Snake-Mini-Game/')">
+      🎮 Snake Mini Game <span>Snake Game</span>
+    </button>
+    <button onclick="openProject('https://bositkhannn.github.io/Chess_Personality_Test/')">
+      ♟ Chess Personality Test <span>Chess Test</span>
+    </button>
+  </div>
+
+  <script>
+    const tg = window.Telegram.WebApp;
+    tg.expand(); // make full-screen inside Telegram
+
+    function openProject(url) {
+      window.open(url, "_blank");
+    }
+  </script>
+</body>
+</html>
